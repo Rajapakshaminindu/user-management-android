@@ -12,7 +12,7 @@ A modern Android application for managing user profiles with an intuitive Jetpac
 - 🔐 **Update Passwords** - Secure password modification with validation and visibility toggles
 - 🗑️ **Delete Users** - Remove users safely with confirmation dialogs
 - 💾 **Local Database** - Persistent Room database caching with reactive Flow streams
-- 🎨 **Modern UI** - Material Design 3 and Jetpack Compose
+
 
 ---
 
