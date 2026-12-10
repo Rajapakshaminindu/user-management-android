@@ -14,7 +14,7 @@ A modern Android application for managing user profiles with an intuitive Jetpac
 - 💾 **Local Database** - Persistent Room database caching with reactive Flow streams
 
 
----
+
 
  🛠️ Tech Stack
 
