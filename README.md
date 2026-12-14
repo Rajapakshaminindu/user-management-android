@@ -48,7 +48,7 @@ cd user-management-android
 
 ---
 
-## 📁 Project Structure
+ 📁 Project Structure
 
 ```
 app/src/
