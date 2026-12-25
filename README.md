@@ -29,7 +29,7 @@ A modern Android application for managing user profiles with an intuitive Jetpac
 
  🚀 Getting Started
 
-### Prerequisites
+## Prerequisites
 - Android Studio Ladybug or later
 - JDK 17
 - Android SDK 37
